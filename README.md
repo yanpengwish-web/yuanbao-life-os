@@ -10,6 +10,14 @@ Built for the **OpenAI Build Week — Apps for Your Life** track with **Codex an
 
 Chinese documentation: [README.zh-CN.md](README.zh-CN.md)
 
+## Demo, submission, and APKs
+
+- **2:19 public demo:** [Watch Yuanbao Life OS on YouTube](https://youtu.be/5_hYoubMkB8)
+- **OpenAI Build Week entry:** [View the submitted Devpost project](https://devpost.com/software/yuanbao-life-os)
+- **Ready-to-install builds:** [Download all three Android APKs](https://github.com/yanpengwish-web/yuanbao-life-os/releases/tag/v1.0.0-build-week)
+
+The narrated demo shows all three real applications running and explains how Codex with GPT-5.6 accelerated product decisions, Kotlin implementation, regression testing, Gradle validation, and APK packaging.
+
 ## Why Yuanbao deserves to exist
 
 Most “life super-apps” centralize data by centralizing trust. Yuanbao takes the opposite approach: it provides the breadth of a life platform without turning a person’s schedule, pet-health history, notes, or holdings into cloud exhaust. Each app is independently installable, works locally, exports human-readable JSON, and solves one domain exceptionally well.

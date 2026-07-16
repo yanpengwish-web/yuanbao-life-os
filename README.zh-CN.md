@@ -6,6 +6,14 @@
 
 本项目使用 **Codex + GPT-5.6** 构建，参加 **OpenAI Build Week — Apps for Your Life** 赛道。
 
+## 演示、参赛页与 APK
+
+- **2 分 19 秒公开演示：**[在 YouTube 观看 Yuanbao Life OS](https://youtu.be/5_hYoubMkB8)
+- **OpenAI Build Week 参赛项目：**[查看已提交的 Devpost 页面](https://devpost.com/software/yuanbao-life-os)
+- **可直接安装的构建：**[下载三款 Android APK](https://github.com/yanpengwish-web/yuanbao-life-os/releases/tag/v1.0.0-build-week)
+
+带旁白的演示展示了三款真实应用的运行过程，并说明 Codex 与 GPT-5.6 如何加速产品决策、Kotlin 实现、回归测试、Gradle 验证和 APK 打包。
+
 ## 三个应用
 
 - **元宝日程**：日/周/月/四象限计划、循环待办、范围日期、提醒与闹钟、逾期顺延、完成规则、批量管理、系统日历、三种桌面小组件、横屏专注动画，以及支持网格、绘画、图片、浮动文字、图层与撤销重做的自由笔记。
@@ -65,4 +73,3 @@ sdk.dir=C\:\\path\\to\\Android\\Sdk
 ## 开源许可
 
 MIT，见 [LICENSE](LICENSE)。
-
