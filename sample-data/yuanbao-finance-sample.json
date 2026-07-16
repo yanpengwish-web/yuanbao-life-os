@@ -1,0 +1,47 @@
+{
+  "kind": "yuanbao-finance-backup",
+  "version": 1,
+  "exportedAt": 1784174400000,
+  "holdings": [
+    {
+      "name": "Broad Market Index Fund",
+      "code": "DEMO300",
+      "assetType": "INDEX_FUND",
+      "market": "CHINA_A",
+      "currency": "CNY",
+      "marketValueMinor": 4200000,
+      "costValueMinor": 3800000,
+      "accountName": "Build Week Demo"
+    },
+    {
+      "name": "Global Technology Fund",
+      "code": "DEMO100",
+      "assetType": "EQUITY_FUND",
+      "market": "UNITED_STATES",
+      "currency": "CNY",
+      "marketValueMinor": 2600000,
+      "costValueMinor": 2300000,
+      "accountName": "Build Week Demo"
+    },
+    {
+      "name": "Emergency Cash",
+      "code": null,
+      "assetType": "CASH",
+      "market": "OTHER",
+      "currency": "CNY",
+      "marketValueMinor": 3200000,
+      "costValueMinor": 3200000,
+      "accountName": "Build Week Demo"
+    }
+  ],
+  "plans": [
+    {
+      "holdingCode": "DEMO300",
+      "holdingName": "Broad Market Index Fund",
+      "amountMinor": 50000,
+      "enabled": true,
+      "startDate": "2026-07-01",
+      "lastAppliedDate": "2026-07-15"
+    }
+  ]
+}

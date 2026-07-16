@@ -1,0 +1,28 @@
+# Android / Gradle
+.gradle/
+.gradle-user-home/
+**/build/
+local.properties
+*.apk
+*.aab
+
+# IDE / OS
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
+
+# Codex working metadata and local-only source references
+.agents/
+.codex/
+.tools/
+video-output/
+deliverables/
+IMG_*.jpg
+dog_reference.pngjpg.png
+exec-*.png
+
+# Signing material
+*.jks
+*.keystore
+keystore.properties

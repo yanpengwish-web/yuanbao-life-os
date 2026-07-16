@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">元宝日程</string>
+    <string name="widget_today_description">今日待办列表</string>
+    <string name="widget_compact_description">今日待办速览</string>
+    <string name="widget_quadrant_description">今日四象限统计</string>
+    <string name="widget_empty">暂无待办</string>
+    <string name="widget_quadrant_title">今日四象限</string>
+</resources>

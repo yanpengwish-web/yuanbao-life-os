@@ -1,0 +1,67 @@
+{
+  "version": 5,
+  "exportedAt": "2026-07-16T12:00:00",
+  "todos": [
+    {
+      "id": 101,
+      "title": "Prepare the Build Week demo",
+      "description": "Show the three Yuanbao apps and the Codex decision trail.",
+      "quadrant": "URGENT",
+      "startDate": "2026-07-16",
+      "endDate": "2026-07-16",
+      "remindEnabled": true,
+      "remindAt": "2026-07-16T18:30:00",
+      "alarmReminderEnabled": false,
+      "isCompleted": false,
+      "completedAt": null,
+      "createdAt": "2026-07-16T09:00:00",
+      "updatedAt": "2026-07-16T09:00:00",
+      "colorIndex": 0,
+      "repeatType": "OFF",
+      "repeatDays": "",
+      "repeatDayOfMonth": null,
+      "repeatMonth": null,
+      "repeatMonthDay": null,
+      "rolloverDays": 0
+    },
+    {
+      "id": 102,
+      "title": "Evening walk with Yuanbao",
+      "description": "A small routine that matters every day.",
+      "quadrant": "IMPORTANT",
+      "startDate": "2026-07-16",
+      "endDate": "2026-07-16",
+      "remindEnabled": false,
+      "remindAt": null,
+      "alarmReminderEnabled": false,
+      "isCompleted": true,
+      "completedAt": "2026-07-16T20:10:00",
+      "createdAt": "2026-07-15T20:00:00",
+      "updatedAt": "2026-07-16T20:10:00",
+      "colorIndex": 2,
+      "repeatType": "DAILY",
+      "repeatDays": "",
+      "repeatDayOfMonth": null,
+      "repeatMonth": null,
+      "repeatMonthDay": null,
+      "rolloverDays": 0
+    }
+  ],
+  "notes": [
+    {
+      "id": 201,
+      "title": "Build Week story",
+      "category": "SQUARE",
+      "content": "A private life OS for time, care, and money.\nBuilt with Codex and GPT-5.6.",
+      "backgroundArgb": -263,
+      "imageUri": null,
+      "imagesJson": "[]",
+      "drawingJson": "[]",
+      "textStyleJson": "{}",
+      "floatingTextJson": "[]",
+      "createdAt": "2026-07-16T09:30:00",
+      "updatedAt": "2026-07-16T09:30:00"
+    }
+  ]
+}
+
